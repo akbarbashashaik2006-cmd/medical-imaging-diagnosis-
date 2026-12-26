@@ -1,0 +1,25 @@
+# Install PyTorch with CUDA first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+torch>=2.4
+torchvision>=0.19
+timm>=1.0
+albumentations>=2.0
+numpy
+pandas
+scikit-learn
+pydicom>=3.0
+pylibjpeg
+opencv-python-headless
+pillow
+matplotlib
+tqdm
+faiss-cpu
+sentence-transformers
+pypdf
+requests
+streamlit>=1.50
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart
+reportlab
+pytest

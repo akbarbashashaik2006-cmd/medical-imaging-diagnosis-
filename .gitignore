@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+venv/
+
+# Patient data, reports and local databases: never commit these
+data/
+*.db
+*.dcm
+logs/
+
+# Large or third-party files, created or added locally
+models/*
+!models/metrics.json
+knowledge_base/
+src/rag/
+reports/figures/anatomy3d/
+
+# Settings and secrets
+.env
+.env.*
