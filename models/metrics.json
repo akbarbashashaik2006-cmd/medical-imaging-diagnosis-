@@ -1,0 +1,86 @@
+{
+  "split": "test",
+  "n_test": 4003,
+  "classification": {
+    "accuracy": 0.7222083437421933,
+    "macro_f1": 0.7236702296549801,
+    "macro_auc_ovr": 0.9011770128708226,
+    "label_threshold": 0.23999999999999994,
+    "opacity_label_sensitivity": 0.8406417112299466,
+    "per_class": {
+      "Normal": {
+        "precision": 0.7973352033660589,
+        "recall": 0.8773148148148148,
+        "f1-score": 0.8354151359294636,
+        "support": 1296.0
+      },
+      "Lung Opacity": {
+        "precision": 0.5923134890730972,
+        "recall": 0.8406417112299466,
+        "f1-score": 0.6949602122015915,
+        "support": 935.0
+      },
+      "Other Abnormality": {
+        "precision": 0.7744,
+        "recall": 0.54627539503386,
+        "f1-score": 0.6406353408338848,
+        "support": 1772.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1137,
+        10,
+        149
+      ],
+      [
+        16,
+        786,
+        133
+      ],
+      [
+        273,
+        531,
+        968
+      ]
+    ]
+  },
+  "opacity_screening": {
+    "auc": 0.9080363803693814,
+    "threshold": 0.1431296169757843,
+    "sensitivity_recall": 0.9219251336898395,
+    "specificity": 0.7134941329856584,
+    "ppv_precision": 0.49511774842044803,
+    "npv": 0.9677276746242264,
+    "f1": 0.6442451420029895,
+    "tp": 862,
+    "fp": 879,
+    "tn": 2189,
+    "fn": 73
+  },
+  "calibration": {
+    "temperature": 1.1093097925186157,
+    "ece_before": 0.05026422217283552,
+    "ece_after": 0.03147428716357696
+  },
+  "localisation": {
+    "detector_rsna_map": 0.20874013605442174,
+    "pipeline_rsna_map": 0.24027249048286914,
+    "detector_score_threshold": 0.7,
+    "metric": "RSNA challenge mAP, IoU 0.40-0.75 step 0.05, TEST split"
+  },
+  "gradcam_alignment": {
+    "n_positive_images": 935,
+    "pointing_game_accuracy": 0.8406417112299466,
+    "mean_energy_in_box": 0.5801806637501401,
+    "mean_box_area_fraction": 0.11630936076934324,
+    "mean_iou_top20": 0.3107747275659416
+  },
+  "model": {
+    "backbone": "convnext_tiny.fb_in22k_ft_in1k",
+    "img_size": 384,
+    "epoch": 7,
+    "val_macro_auc": 0.8938582339306013,
+    "val_opacity_auc": 0.8911594112294301
+  }
+}
