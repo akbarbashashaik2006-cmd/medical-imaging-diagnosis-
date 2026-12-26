@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUCENT · AI Chest X-ray Diagnosis</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2305080F'/%3E%3Cpath d='M30 14c-8 2-16 14-16 26 0 7 4 10 9 8 5-2 7-6 7-12z' fill='%234FE3D6'/%3E%3Cpath d='M34 14c8 2 16 14 16 26 0 7-4 10-9 8-5-2-7-6-7-12z' fill='%235B8CFF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/app.css">
+  <script type="importmap">
+    { "imports": { "three": "/static/vendor/three.module.js", "three/addons/": "/static/vendor/" } }
+  </script>
+</head>
+<body>
+  <div class="bg"><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div><div class="grid-bg"></div></div>
+
+  <header class="topbar">
+    <a class="brand" href="#/analyze">
+      <svg viewBox="0 0 64 64" class="brand-mark" aria-hidden="true">
+        <defs><linearGradient id="bm" x1="0" x2="1"><stop offset="0" stop-color="#4FE3D6"/><stop offset="1" stop-color="#5B8CFF"/></linearGradient></defs>
+        <path d="M29 10c-9 2-19 16-19 30 0 9 5 13 11 10 6-3 8-8 8-15z" fill="url(#bm)" opacity=".95"/>
+        <path d="M35 10c9 2 19 16 19 30 0 9-5 13-11 10-6-3-8-8-8-15z" fill="url(#bm)" opacity=".65"/>
+        <rect x="30.5" y="4" width="3" height="22" rx="1.5" fill="#cfefff"/>
+      </svg>
+      <span class="brand-word">LUCENT</span>
+      <span class="brand-sub">AI Radiology · PS #05</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/analyze" data-r="analyze">Analyze</a>
+      <a href="#/case" data-r="case" id="nav-case" class="hidden">Case</a>
+      <a href="#/worklist" data-r="worklist">Worklist</a>
+      <a href="#/history" data-r="history">History</a>
+      <a href="#/performance" data-r="performance">Performance</a>
+      <a href="#/system" data-r="system">System</a>
+    </nav>
+    <div class="chips" id="status-chips"><span class="chip"><i class="dot"></i>connecting…</span></div>
+  </header>
+
+  <main id="view"></main>
+
+  <div id="processing" class="processing hidden" aria-live="polite"></div>
+  <div id="toasts" class="toasts"></div>
+
+  <footer class="foot">
+    AI-generated decision support for clinicians — not a diagnosis until reviewed and signed by a qualified clinician.
+    Models trained on the RSNA Pneumonia Detection Challenge; guideline: ATS/IDSA 2019 CAP.
+  </footer>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>
