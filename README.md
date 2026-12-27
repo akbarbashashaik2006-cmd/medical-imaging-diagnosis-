@@ -2,6 +2,23 @@
 
 ![LUCENT 3D chest view with the AI result](docs/images/lucent_3d_view.jpg)
 
+## 🎬 Watch the demo (1:20)
+
+[![Play the demo video](docs/images/demo.jpg)](https://akbarbashashaik2006-cmd.github.io/?demo=medical)
+
+### An AI that reads a chest X-ray, and shows its reasons
+
+It looks for signs of pneumonia, marks where they are, and drafts a report with guideline sources. A second agent
+checks the report, and a doctor makes the final decision.
+
+- **92.2 %** of pneumonia cases caught, at 71.3 % specificity (AUC **0.908**)
+- Tested on **4,003** patients kept out of training
+- Vision models, search over medical guidelines, a verifier agent and doctor sign-off in one working app
+
+**[▶ Play the video](https://akbarbashashaik2006-cmd.github.io/?demo=medical)** · *Narrated by an AI voice (ElevenLabs).*
+
+## About the project
+
 **Hackathon PS #05, team project** · Chest X-ray pneumonia diagnosis with deep learning, Grad-CAM explainability,
 guideline-grounded RAG, a clinical verifier agent and human-in-the-loop sign-off. Runs fully offline on one
 consumer GPU (tested on an RTX 4050 Laptop, 6 GB — far inside the 24 GB budget).
